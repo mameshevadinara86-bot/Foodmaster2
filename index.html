@@ -1,0 +1,182 @@
+--- index.html ---
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FoodMaster — Натуральные продукты</title>
+  <meta name="description" content="FoodMaster — натуральные продукты: масла, джемы, пасты. Современный адаптивный лендинг с множеством анимаций." />
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="loader">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <header id="site-header" class="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">Food<span>Master</span></a>
+
+      <button id="burger" class="burger" aria-label="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="#products">Продукция</a></li>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#stats">Достижения</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="parallax" data-speed="0.3"></div>
+      <div class="container hero-inner">
+        <h1 class="typewriter">Натуральная еда от FoodMaster — вкусно и полезно</h1>
+        <p class="lead reveal">Органические масла, джемы и пасты — сделано с любовью.</p>
+        <div class="hero-actions">
+          <button class="btn ripple" data-modal-open>Узнать больше</button>
+          <a href="#products" class="btn ghost">Наши продукты</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Продукция FoodMaster</h2>
+        <div class="tabs">
+          <div class="tabs-nav">
+            <button class="tab-btn active" data-tab="oils">Масла</button>
+            <button class="tab-btn" data-tab="jams">Джемы</button>
+            <button class="tab-btn" data-tab="pastes">Пасты</button>
+          </div>
+          <div class="tabs-content">
+            <div id="oils" class="tab-panel active fade"> 
+              <div class="grid">
+                <!-- Card with 3D tilt -->
+                <article class="card tilt reveal">
+                  <img src="https://img.freepik.com/premium-photo/png-olive-oil-isolated-white-background_185193-161464.jpg" alt="Оливковое масло">
+                  <h3>Оливковое масло</h3>
+                  <p>Холодного отжима, идеально для салатов.</p>
+                  <div class="price">$8.99</div>
+                </article>
+
+                <article class="card tilt reveal">
+                  <img src="https://pcdn.goldapple.ru/p/p/19000044219/imgmain_fcc3fa527f114b46bf8af642bfa57a25.jpg" alt="Кокосовое масло">
+                  <h3>Кокосовое масло</h3>
+                  <p>Для кулинарии и ухода за кожей.</p>
+                  <div class="price">$6.50</div>
+                </article>
+
+                <article class="card tilt reveal">
+                  <img src="https://s2.stc.all.kpcdn.net/expert/wp-content/uploads/2022/08/luchshee-podsolnechnoe-maslo-960x540.jpg" alt="Семечковое масло">
+                  <h3>Семечковое масло</h3>
+                  <p>Богато витаминами и омега-кислотами.</p>
+                  <div class="price">$7.20</div>
+                </article>
+              </div>
+            </div>
+
+            <div id="jams" class="tab-panel fade">
+              <p class="reveal">Ароматные джемы из локальных ягод. <strong>Лучше всего — с тёплым хлебом.</strong></p>
+            </div>
+
+            <div id="pastes" class="tab-panel fade">
+              <p class="reveal">Ореховые и овощные пасты — отличный источник белка и вкуса.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accordion / FAQ -->
+    <section id="about" class="section gray">
+      <div class="container">
+        <h2 class="section-title reveal">О нас / Часто спрашивают</h2>
+        <div class="accordion">
+          <button class="acc-head">Откуда у вас продукты?<span class="acc-icon">+</span></button>
+          <div class="acc-body">Мы работаем с локальными фермерами и тщательно отбираем поставщиков.</div>
+
+          <button class="acc-head">Можно ли вернуть товар?<span class="acc-icon">+</span></button>
+          <div class="acc-body">Да — в течение 14 дней при сохранении упаковки и чека.</div>
+
+          <button class="acc-head">Есть ли оптовые предложения?<span class="acc-icon">+</span></button>
+          <div class="acc-body">Да, напишите нам на почту или через форму.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats / Counters -->
+    <section id="stats" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Наши достижения</h2>
+        <div class="stats-grid">
+          <div class="stat reveal">
+            <div class="count" data-target="1250">0</div>
+            <div class="label">Постоянных клиентов</div>
+          </div>
+          <div class="stat reveal">
+            <div class="count" data-target="3200">0</div>
+            <div class="label">Проданных товаров</div>
+          </div>
+          <div class="stat reveal">
+            <div class="count" data-target="15">0</div>
+            <div class="label">Лет на рынке</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Form -->
+    <section id="contact" class="section gray">
+      <div class="container">
+        <h2 class="section-title reveal">Связаться с нами</h2>
+        <form id="contact-form" class="contact-form">
+          <div class="row">
+            <label>Имя<input name="name" required></label>
+            <label>Email<input name="email" type="email" required></label>
+          </div>
+          <label>Сообщение<textarea name="message" required></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Отправить</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <small>© FoodMaster — 2025</small>
+        <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" data-modal-close aria-label="Закрыть">×</button>
+      <h3>Узнать о продукции</h3>
+      <p>Оставьте ваш email, и мы пришлем прайс-лист и скидку 10%.</p>
+      <form class="modal-form">
+        <input name="email" type="email" placeholder="Email" required>
+        <div style="display:flex;gap:.5rem"><button class="btn" type="submit">Получить</button><button class="btn ghost" data-modal-close type="button">Отмена</button></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
